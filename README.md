@@ -4,7 +4,9 @@ Prototipo de dos semáforos para una maqueta. La placa A crea la red Wi-Fi, sirv
 
 ## Simulador 3D
 
-[Abre el simulador en GitHub Pages](https://imsebarz.github.io/semaforo-esp32-c3/). Pulsa **Solicitar prioridad** para ver el paso de la ambulancia o **Reproducir** para observar el ciclo normal. La señal Wi-Fi es simulada.
+[Abre el simulador en GitHub Pages](https://imsebarz.github.io/semaforo-esp32-c3/). Selecciona **Ambulancia** o **Policía**, escoge un cruce y pulsa **Solicitar prioridad** cuando la unidad esté en rango. En **Barrio** puedes recorrer la maqueta y visitar el río, el Metro y el Coltejer.
+
+Cada uno de los tres cruces simula su propio ciclo A/B. El mapa comprime lugares de Medellín y la señal Wi-Fi es simulada. Las texturas se generaron como un atlas cenital de materiales urbanos con ImageGen.
 
 ## Cargar las placas
 
