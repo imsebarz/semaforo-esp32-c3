@@ -2,6 +2,10 @@
 
 Prototipo de dos semáforos para una maqueta. La placa A crea la red Wi-Fi, sirve la página de prioridad y envía la fase del ciclo a B mediante ESP-NOW.
 
+## Simulador 3D
+
+[Abre el simulador en GitHub Pages](https://imsebarz.github.io/semaforo-esp32-c3/). Pulsa **Solicitar prioridad** para ver el paso de la ambulancia o **Reproducir** para observar el ciclo normal. La señal Wi-Fi es simulada.
+
 ## Cargar las placas
 
 1. Instala el paquete **esp32** de Espressif en Arduino IDE. Selecciona tu modelo de ESP32-C3 y su puerto.
